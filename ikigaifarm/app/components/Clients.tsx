@@ -17,6 +17,14 @@ const Belt = () => {
     '/Client10.png',
     '/Client11.png',
     '/Client12.png',
+    '/Client13.webp',
+    '/Client14.webp',
+    '/Client15.webp',
+    '/Client16.webp',
+    '/Client17.webp',
+    '/Client18.webp',
+    '/Client19.png',
+    '/Client20.webp',
   ]
 
   return (
